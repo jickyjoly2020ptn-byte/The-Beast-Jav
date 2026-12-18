@@ -19,8 +19,8 @@ from telegram.ext import (
 # ⚙️ The Beast BOT CONFIGURATION
 # ==============================================================================
 BOT_NAME = "The Beast"
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8817881228:AAHmGFfRHo1v1ePN8VMTYDHgo8C0MPGieqA")
-PRIVATE_STORAGE_ID = int(os.getenv("PRIVATE_STORAGE_ID", "-1003972278465"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9076730491:AAFQWN1gPvlJx6XDcmOwkztDjNuLKBukcL4")
+PRIVATE_STORAGE_ID = int(os.getenv("PRIVATE_STORAGE_ID", "-1005937768323"))
 BANNER_IMAGE = os.getenv(
     "BANNER_IMAGE",
     "AgACAgUAAxkBAAMDan7onZs6va2oc5n5hz3eiVgVHl0AAnYSaxsr-PlXhID1PbDIDc0BAAMCAAN5AAM9BA",
@@ -31,9 +31,9 @@ PROTECT_CONTENT = os.getenv("PROTECT_CONTENT", "false").lower() in ("1", "true",
 
 # Force Subscribe Channels (3 channels)
 CHANNELS = [
-    {"id": -1003884493930, "url": "https://t.me/freemanpromax", "label": "📢 Channel 1 Join ရန်"},
-    {"id": -1003500767215, "url": "https://t.me/freemanmovie", "label": "📢 Channel 2 Join ရန်"},
-    {"id": -1002298668032, "url": "https://t.me/khantpoemchannel", "label": "📢 Channel 3 Join ရန်"},
+    {"id": -1002643323081, "url": "https://t.me/qwertyuiopasdfghjkml", "label": "📢 Channel 1 Join ရန်"},
+    {"id": -1005676475602, "url": "https://t.me/kozawwgyi", "label": "📢 Channel 2 Join ရန်"},
+    {"id": -1005952534495, "url": "https://t.me/+TBXfU8R_TIU5YjY1", "label": "📢 Channel 3 Join ရန်"},
 ]
 # ==============================================================================
 
